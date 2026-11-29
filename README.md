@@ -8,6 +8,8 @@ https://instagram.com
 
 https://twitch.tv
 
+https://whatsapp.com
+
 https://discord.com/app
 
 https://reddit.com
