@@ -6,6 +6,8 @@ https://xbox.com/play
 
 https://instagram.com
 
+https://krillion.io
+
 https://twitch.tv
 
 https://whatsapp.com
