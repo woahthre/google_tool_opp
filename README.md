@@ -6,6 +6,8 @@ https://xbox.com/play
 
 https://instagram.com
 
+https://claude.ai
+
 https://krillion.io
 
 https://twitch.tv
