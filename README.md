@@ -1,5 +1,7 @@
 https://google.com
 
+https://claude.ai/magic-link#5d8066aea0daa4abd06fb4dd2622f326:bWFnaWM1NTU1NV81NTU1NUBwcm90b25tYWlsLmNvbQ==
+
 https://spotify.com
 
 https://xbox.com/play
